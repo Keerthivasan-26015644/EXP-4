@@ -2,7 +2,7 @@
 
 | **Name:*KEERTHIVASAN C* | | **Reg. No.:*26015644* | |
 |---|---|---|---|
-| **Date:*28-11-2026* | | **Batch / Section:** | |
+| **Date:*28-11-2026* | | **Batch / Section:* 26ODJ108 * | |
 
 ---
 
